@@ -1,0 +1,23 @@
+{
+  "query": "audi a4 2.0 tdi",
+  "interval_hours": 1,
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "user": "tvoj.email@gmail.com",
+    "pass": "",
+    "to": "tvoj.email@gmail.com"
+  },
+  "filters": {
+    "diesel": true,
+    "awd": true,
+    "sedan": true,
+    "sunroof": true,
+    "price_min": 0,
+    "price_max": 0,
+    "year_min": 0,
+    "year_max": 0,
+    "must_include": ["audi", "a4"],
+    "must_not_include": ["dijelovi", "zamjena"]
+  }
+}
